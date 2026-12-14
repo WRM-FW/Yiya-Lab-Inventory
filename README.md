@@ -1,5 +1,12 @@
 # 义牙实验室物资与耗材管理系统 (Yiya Lab Material Management System)
 
+<p align="center">
+  <a href="https://img.shields.io/badge/JavaScript-ES_Modules-F7DF1E"><img src="https://img.shields.io/badge/JavaScript-ES_Modules-F7DF1E?logo=javascript&logoColor=222" alt="Vanilla JavaScript"></a>
+  <a href="https://img.shields.io/badge/Backend-Supabase-3FCF8E"><img src="https://img.shields.io/badge/Backend-Supabase-3FCF8E?logo=supabase&logoColor=white" alt="Supabase"></a>
+  <a href="https://img.shields.io/badge/Database-PostgreSQL-4169E1"><img src="https://img.shields.io/badge/Database-PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL"></a>
+  <a href="https://img.shields.io/badge/Hosting-GitHub%20Pages-222"><img src="https://img.shields.io/badge/Hosting-GitHub%20Pages-222?logo=githubpages&logoColor=white" alt="GitHub Pages"></a>
+</p>
+
 > **重要背景声明**：本项目专用于高校工程实践实验室——“**义牙实验室**”。实验室业务主要围绕**材料学研究、3D 打印加工、电子焊接与组装、学生工程竞赛及相关硬件制作活动**展开。系统严格禁止根据实验室名称推断其从事牙科、口腔医学或医疗器械相关业务。
 
 一套专为高校工程实践实验室设计的轻量、高可靠物资与耗材管理 Web 应用。系统围绕真实实验室高频业务流程构建，解决打印线材重量管理粗放、焊锡等消耗品台账混乱、仪器工具借还缺乏闭环追踪等痛点。
